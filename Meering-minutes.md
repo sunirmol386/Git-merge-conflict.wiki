@@ -1,38 +1,26 @@
-== Meeting Minutes ==
+== Meeting Details ==
+* **Date/Location:** 20-September-2024 at 11:00 AM Online (via Voice channel, Discord)
 
-=== Date/Location ===
-* **Date:** 20-09-2024
-* **Location:** Voice channel, Discord
+== Reminders ==
+# The team continues to use GitHub for version control and Discord for communication.
+# The project "National Disaster Response System" is underway with user stories defined and interviews ongoing.
+# Initial coding standards have been discussed, and team roles are being assigned.
 
-=== Attendees ===
-* Syeda Faria Sithi (SF)
-* Nasrin Akter Shimu (NA)
-* Sovon Mallick (SM)
-* Sunirmol Mollik Nil (SMN)
-* Musfikus Salihin Sifat (MS)
-* Sadman Sakib Sarkar (SS)
+== Decisions Needed ==
+# **Select Documentation Tool:**
+## * Review findings on documentation tools (e.g., Javadoc, Sphinx, Doxygen) presented by assigned team members.
+## * Discuss pros and cons of each tool based on the team's needs.
+## * Vote on the final documentation tool to be used for the project.
 
-=== Start Time ===
-* 11:00 AM
-
-=== End Time ===
-* 12:00 PM
-
-=== Meeting Chair ===
-* MS
-
-=== Minute Taker ===
-* SMN
-
-=== Decisions ===
-# Javadoc is selected as the official documentation tool for the project work.
-# The importance of using standard documentation practices was emphasized.
-# Members agreed to incorporate Javadoc's features in their coding practices.
-
-=== Actions ===
-{| class="wikitable"
-|-
-! Task !! Allocated Team Members !! Deadline
-|-
-| Prepare a presentation on Javadoc usage || SM || 25-09-2024
-|}
+== General Items ==
+# **Tool Presentation:**
+## * Team members who researched documentation tools will present their findings, including a summary of advantages and disadvantages for each.
+## * Encourage questions and feedback from the team to clarify any doubts.
+# **Final Decision on Tool:**
+## * Facilitate a discussion to ensure all team members are comfortable with the chosen tool.
+## * Conduct a vote to finalize the selection.
+# **Next Steps:**
+## * Discuss immediate actions to implement the chosen tool.
+## * Set a timeline for documentation practices and reviews.
+# **Open Floor:**
+## * Allow time for any additional questions, suggestions, or concerns from team members.
